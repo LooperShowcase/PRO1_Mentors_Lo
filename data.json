@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+    "id": 1, 
+    "name": "Alice Johnson",
+     "email": "alice.johnson@example.com", 
+     "age": 28, 
+     "city": "New York"
+ },
+   
+  
+    {"id": 2, "name": "Bob Smith", "email": "bob.smith@example.com", "age": 34, "city": "Los Angeles"},
+    {"id": 3, "name": "Charlie Lee", "email": "charlie.lee@example.com", "age": 22, "city": "Chicago"},
+    {"id": 4, "name": "Diana White", "email": "diana.white@example.com", "age": 31, "city": "Houston"},
+    {"id": 5, "name": "Ethan Brown", "email": "ethan.brown@example.com", "age": 27, "city": "Phoenix"},
+    {"id": 6, "name": "Fiona Green", "email": "fiona.green@example.com", "age": 29, "city": "Philadelphia"},
+    {"id": 7, "name": "George Black", "email": "george.black@example.com", "age": 35, "city": "San Antonio"},
+    {"id": 8, "name": "Hannah King", "email": "hannah.king@example.com", "age": 24, "city": "San Diego"},
+    {"id": 9, "name": "Ian Scott", "email": "ian.scott@example.com", "age": 32, "city": "Dallas"},
+    {"id": 10, "name": "Julia Adams", "email": "julia.adams@example.com", "age": 26, "city": "San Jose"}
+  ]
+}
